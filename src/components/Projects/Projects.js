@@ -59,7 +59,7 @@ const Projects = () => {
           icon1={<BsGithub />}
           icon2={<FaGlobe />}
           link1={"https://github.com/Sameeer-Ahmad/ArtGallary"}
-          link2={"https://art-gallary-do7i.vercel.app/"}
+          link2={"https://the-artline.vercel.app/"}
           tag1={<FaReact />}
           tag2={<SiChakraui />}
           tag3={<SiExpress />}
