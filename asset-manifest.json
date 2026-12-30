@@ -1,32 +1,24 @@
 {
   "files": {
-    "main.css": "/static/css/main.2427feae.css",
-    "main.js": "/static/js/main.7e614149.js",
-    "static/js/453.6bc46d96.chunk.js": "/static/js/453.6bc46d96.chunk.js",
-    "static/media/theArtline.png": "/static/media/theArtline.af1f729eaa25220897a9.png",
-    "static/media/contactImg.png": "/static/media/contactImg.c22ba41df4fd8d549bb9.png",
-    "static/media/bannerImg.png": "/static/media/bannerImg.af3f3fc1d6fee794a322.png",
-    "static/media/facebook.png": "/static/media/facebook.78c85c1cbcab9778f72d.png",
-    "static/media/sameer-portfolio.png": "/static/media/sameer-portfolio.d0433f66af94a46eafb8.png",
-    "static/media/Audio-Insight.png": "/static/media/Audio-Insight.1ed0259b11efc6cc2b5b.png",
-    "static/media/mudra.png": "/static/media/mudra.aeb45ac8211bc6b74ebf.png",
-    "static/media/Tmetric.png": "/static/media/Tmetric.c46f812bb7fff5424318.png",
-    "static/media/Sameer-Ahmad-resume.pdf": "/static/media/Sameer-Ahmad-resume.c5d73c3ecc12eae08e91.pdf",
-    "static/media/animatedLogo.png": "/static/media/animatedLogo.99ee5d47d8d8a317aac3.png",
-    "static/media/react.png": "/static/media/react.ee936c8c1da8a770ac9e.png",
-    "static/media/css3.png": "/static/media/css3.4b510ec2759f529c8c71.png",
-    "static/media/java.png": "/static/media/java.ca1cd27389ab756a8dc6.png",
-    "static/media/mongodb.png": "/static/media/mongodb.3e7e7ee15b096e79077e.png",
-    "static/media/nodejs.png": "/static/media/nodejs.66d1370eba9bd668fd8d.png",
-    "static/media/chakraui.png": "/static/media/chakraui.ef322a9ab62e7a63ff93.png",
-    "static/media/html5.png": "/static/media/html5.720e3bc2f3cc8421a607.png",
+    "main.css": "/static/css/main.28bcf35e.css",
+    "main.js": "/static/js/main.2abf5906.js",
+    "static/media/the-artline.webp": "/static/media/the-artline.6855887535b1cd9132d6.webp",
+    "static/media/tripcircle.webp": "/static/media/tripcircle.2d6b01d3a7732214f9c5.webp",
+    "static/media/tripcircle-phone.webp": "/static/media/tripcircle-phone.bce6e377ba2a0b63933d.webp",
+    "static/media/the-artline-phone.webp": "/static/media/the-artline-phone.74025f1b01079e7d3e4c.webp",
+    "static/media/sameer-portrait.webp": "/static/media/sameer-portrait.c8d18fb5bf590a38402f.webp",
+    "static/media/cashcompass.webp": "/static/media/cashcompass.65b4cb19d1fe76ac2b78.webp",
+    "static/media/career360.webp": "/static/media/career360.13248178d3fa48f64293.webp",
+    "static/media/career360-phone.webp": "/static/media/career360-phone.7975d8d30b1365d54c25.webp",
+    "static/media/cashcompass-phone.webp": "/static/media/cashcompass-phone.0348109ed4afc6522890.webp",
+    "static/media/audio-insight-phone.webp": "/static/media/audio-insight-phone.0fdfa9320f69cb7a5810.webp",
+    "static/media/audio-insight.webp": "/static/media/audio-insight.482071728dfd98a1647d.webp",
     "index.html": "/index.html",
-    "main.2427feae.css.map": "/static/css/main.2427feae.css.map",
-    "main.7e614149.js.map": "/static/js/main.7e614149.js.map",
-    "453.6bc46d96.chunk.js.map": "/static/js/453.6bc46d96.chunk.js.map"
+    "main.28bcf35e.css.map": "/static/css/main.28bcf35e.css.map",
+    "main.2abf5906.js.map": "/static/js/main.2abf5906.js.map"
   },
   "entrypoints": [
-    "static/css/main.2427feae.css",
-    "static/js/main.7e614149.js"
+    "static/css/main.28bcf35e.css",
+    "static/js/main.2abf5906.js"
   ]
 }
