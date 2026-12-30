@@ -1,36 +1,22 @@
-import { useEffect } from "react";
-import AOS from "aos";
-import "aos/dist/aos.css";
-import "./App.css";
 import Navbar from "./components/Navbar/Navbar";
 import Banner from "./components/Banner/Banner";
-import Skill from "./components/Skill/Skill";
 import Experience from "./components/Experience/Experience";
 import Projects from "./components/Projects/Projects";
+import Skill from "./components/Skill/Skill";
 import Contact from "./components/Contact/Contact";
-import ChatBotComponent from "./components/ChatBot/ChatBot";
-import GoToTop from "./components/GoToTop/GoToTop";
-import Footer from "./components/Footer/Footer";
 
 function App() {
-  useEffect(() => {
-    AOS.init({ once: true });
-  }, []);
-
   return (
-    <div className="w-full h-auto bg-bodyColor heroGlow text-lightText px-4">
-      <Navbar />{" "}
-      <div className="max-w-screen-2xl mx-auto">
-        <Banner />
-        <Skill />
+    <>
+      <Navbar />
+      <Banner />
+      <main className="px-3.5 pb-7 lg:px-side lg:pb-[110px]">
         <Experience />
         <Projects />
+        <Skill />
         <Contact />
-        <Footer />
-        <GoToTop />{" "}
-        <ChatBotComponent />
-      </div>
-    </div>
+      </main>
+    </>
   );
 }
 
