@@ -41,6 +41,8 @@ const ProductDemo = () => {
       ),
     });
 
+  const isFormValid = () => form.current.reportValidity();
+
   const leaveTab = (tab) => {
     setOpenTab(tab);
     setNextTab(null);
@@ -53,7 +55,7 @@ const ProductDemo = () => {
       return;
     }
     setNextTab(null);
-    form.current.reportValidity();
+    isFormValid();
   };
 
   const discardAndLeave = () => {
@@ -107,7 +109,8 @@ const ProductDemo = () => {
             product={product}
             variants={variants}
             variant={variant}
-            onSelect={setVariantId}
+            isFormValid={isFormValid}
+            onSelect={(id) => isFormValid() && setVariantId(id)}
             onChange={changeProduct}
             onChangeVariant={changeVariant}
           />

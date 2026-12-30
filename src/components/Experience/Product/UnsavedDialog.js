@@ -1,15 +1,10 @@
 import { demoHeading } from "../../../styles";
 import { solidButton } from "../Builder/builderStyles";
 import RowButton from "../Builder/RowButton";
+import Popup from "../Popup";
 
 const UnsavedDialog = ({ tabName, onSave, onDiscard, onClose }) => (
-  <div
-    className="fixed inset-0 z-50 grid place-items-center bg-ink/50 p-4 md:absolute md:z-[5]"
-    role="dialog"
-    aria-label="Unsaved changes"
-    onKeyDown={(event) => event.key === "Escape" && onClose()}
-    onClick={(event) => event.target === event.currentTarget && onClose()}
-  >
+  <Popup label="Unsaved changes" className="p-4" onClose={onClose}>
     <div className="w-[min(430px,100%)] rounded-2xl bg-white p-5.5">
       <div className="flex items-center justify-between">
         <p className={demoHeading}>Unsaved changes</p>
@@ -38,7 +33,7 @@ const UnsavedDialog = ({ tabName, onSave, onDiscard, onClose }) => (
         </button>
       </div>
     </div>
-  </div>
+  </Popup>
 );
 
 export default UnsavedDialog;

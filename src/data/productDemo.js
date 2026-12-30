@@ -20,13 +20,17 @@ export const photoColors = {
   leaf: categoryColors.Fresh,
 };
 
-export const createVariant = (id, values, price) => ({
+const startPrices = { "250 g": "199", "500 g": "360", "1 kg": "690" };
+
+export const createVariant = (id, values) => ({
   id,
   values,
   barcode: `89010420${id}`,
   photos: ["sack"],
   variesByStore: false,
-  prices: { everywhere: { price, discount: "0", tiers: [] } },
+  prices: {
+    everywhere: { price: startPrices[values[1]], discount: "0", tiers: [] },
+  },
   stock: { "City Store": "20", "Lake Store": "20" },
   lowStock: "10",
 });
@@ -49,7 +53,7 @@ export const startProduct = {
   ],
   variants: [
     {
-      ...createVariant(1, ["Whole bean", "250 g"], "199"),
+      ...createVariant(1, ["Whole bean", "250 g"]),
       photos: ["sack", "cup"],
       prices: {
         everywhere: {
@@ -61,15 +65,15 @@ export const startProduct = {
       stock: { "City Store": "24", "Lake Store": "6" },
     },
     {
-      ...createVariant(2, ["Whole bean", "500 g"], "360"),
+      ...createVariant(2, ["Whole bean", "500 g"]),
       photos: ["sack", "jar"],
     },
     {
-      ...createVariant(3, ["Ground", "250 g"], "199"),
+      ...createVariant(3, ["Ground", "250 g"]),
       photos: ["cup", "leaf"],
     },
     {
-      ...createVariant(4, ["Ground", "500 g"], "360"),
+      ...createVariant(4, ["Ground", "500 g"]),
       photos: ["jar"],
       stock: { "City Store": "18", "Lake Store": "0" },
     },

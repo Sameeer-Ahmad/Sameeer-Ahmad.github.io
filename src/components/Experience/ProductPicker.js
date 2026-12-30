@@ -22,7 +22,8 @@ const ProductPicker = ({ quantities, onChange }) => {
     if (list === "Past Items") return pastItems.includes(product.name);
     return product.name.toLowerCase().includes(searchText.trim().toLowerCase());
   };
-  const shownProducts = products.filter(isInList).slice(0, 3);
+  const matches = products.filter(isInList);
+  const shownProducts = list === "Search" ? matches.slice(0, 3) : matches;
 
   return (
     <>
@@ -109,7 +110,9 @@ const ProductPicker = ({ quantities, onChange }) => {
             ))}
           </ul>
         ) : (
-          <ul className="grid grid-cols-1 content-start gap-2 sm:grid-cols-3 sm:gap-3">
+          <ul
+            className={`grid grid-cols-1 content-start gap-2 sm:grid-cols-3 sm:gap-3 ${list === "Past Items" ? "2xl:grid-cols-5" : ""}`}
+          >
             {shownProducts.map((product) => (
               <li
                 key={product.name}

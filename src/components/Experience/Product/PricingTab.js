@@ -12,7 +12,13 @@ import VariantStrip from "./VariantStrip";
 
 const MAX_TIERS = 3;
 
-const PricingTab = ({ variants, variant, onSelect, onChangeVariant }) => {
+const PricingTab = ({
+  variants,
+  variant,
+  isFormValid,
+  onSelect,
+  onChangeVariant,
+}) => {
   const [store, setStore] = useState(stores[0]);
   const { prices, variesByStore } = variant;
   const place = variesByStore ? store : "everywhere";
@@ -62,7 +68,7 @@ const PricingTab = ({ variants, variant, onSelect, onChangeVariant }) => {
               type="button"
               className={segment}
               aria-pressed={store === name}
-              onClick={() => setStore(name)}
+              onClick={() => isFormValid() && setStore(name)}
             >
               {name}
             </button>

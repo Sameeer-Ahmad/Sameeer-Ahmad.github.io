@@ -9,7 +9,7 @@ const CouponForm = ({ applied, onChange }) => {
 
   const submitCode = (event) => {
     event.preventDefault();
-    const isRight = code.trim().toUpperCase() === COUPON;
+    const isRight = applied || code.trim().toUpperCase() === COUPON;
     setIsWrong(!isRight);
     onChange(isRight && !applied);
   };

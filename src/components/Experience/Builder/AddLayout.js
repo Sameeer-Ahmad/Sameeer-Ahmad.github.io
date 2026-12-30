@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { createLayout, layoutTypes } from "../../../data/builderDemo";
+import Popup from "../Popup";
 import { thumb } from "./builderStyles";
 import RowButton from "./RowButton";
 import StoreLayout from "./StoreLayout";
@@ -18,13 +19,7 @@ const AddLayout = ({ draft, page, layouts, onAdd, onClose }) => {
   );
 
   return (
-    <div
-      className="fixed inset-0 z-50 grid place-items-center bg-ink/50 p-3 md:absolute md:z-[5] md:p-5"
-      role="dialog"
-      aria-label="Add New Layout"
-      onKeyDown={(event) => event.key === "Escape" && onClose()}
-      onClick={(event) => event.target === event.currentTarget && onClose()}
-    >
+    <Popup label="Add New Layout" className="p-3 md:p-5" onClose={onClose}>
       <div className="grid h-[min(640px,100%)] w-[min(900px,100%)] grid-cols-1 grid-rows-[auto_auto_minmax(0,1fr)] overflow-hidden rounded-2xl bg-white md:h-[min(560px,100%)] md:grid-cols-[180px_minmax(0,1fr)] md:grid-rows-[auto_minmax(0,1fr)]">
         <div className="col-span-full flex items-center justify-between border-b border-line py-3.5 pl-6 pr-4 leading-[1.3]">
           <p>
@@ -83,7 +78,7 @@ const AddLayout = ({ draft, page, layouts, onAdd, onClose }) => {
           ))}
         </div>
       </div>
-    </div>
+    </Popup>
   );
 };
 

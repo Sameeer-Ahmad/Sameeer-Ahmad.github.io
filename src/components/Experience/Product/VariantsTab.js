@@ -32,7 +32,6 @@ const VariantsTab = ({
       createVariant(
         variants.length + index + 1,
         level === 0 ? [value, other] : [other, value],
-        variant.prices.everywhere.price,
       ),
     );
     onChange({
