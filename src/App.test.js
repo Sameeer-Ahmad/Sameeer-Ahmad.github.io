@@ -1,8 +1,9 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import App from "./App";
 
-test('renders learn react link', () => {
+test("shows the main sections", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  ["Experience", "Projects", "Skills", "Contact"].forEach((name) => {
+    expect(screen.getByRole("heading", { level: 2, name })).toBeInTheDocument();
+  });
 });
