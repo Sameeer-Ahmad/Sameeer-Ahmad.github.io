@@ -18,7 +18,7 @@ Harnessing over 1200 hours of expertise, I specialize in crafting fluid, user-ce
 
 - 💬 Ask me about **ReactJS | JavaScript | Chakra UI | Bootstrap | Redux | HTML | CSS | Java**
 
-- 📫 How to reach me **sam9910333@gmail.com**
+- 📫 How to reach me **ahmad17sameer@gmail.com**
 
 
 ## 🌐 Socials:
